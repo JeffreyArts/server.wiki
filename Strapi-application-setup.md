@@ -61,4 +61,4 @@ Go to https://www.example.com/admin and create a admin account, setting up a new
 
 
 # Deploy
-You can now deploy the application with `yarn deploy`. This requires that you commit or stash all your changes, it you don't want to do that for whatever reason. You can deploy using the following command `pm2 deploy ecosystem.config.js production`
+You can now deploy the application with `yarn deploy`. 
