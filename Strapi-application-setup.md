@@ -24,6 +24,9 @@ If this code already exists, you can copy the IdentityFile line, and use your ne
 Go to your repo, and go to `settings > deploy keys > add deploy key`. For the title use <user>@<host>, and paste the contents of `~/.ssh/github_<github_username>_<repo>.pub` here. Leave `allow write access` unchecked!
 
 
+These are all the required steps needed for pm2 to be able to setup the deployment flow.
+
+
 ## Local environment 
 
 1) Download the `ecosystem.config.js` file and place it in the root of your project.
@@ -31,15 +34,14 @@ Go to your repo, and go to `settings > deploy keys > add deploy key`. For the ti
 ```
 DEPLOYMENT_USER=<user>
 DEPLOYMENT_HOST=<host>
-DEPLOYMENT_PATH=/var/www/vite/<project>
-MAX_BACKUPS=5
+DEPLOYMENT_PATH=/var/www/strapi/<project>
+DEPLOYMENT_REPO=git@github.com:<github_username>/<repo>.git
 ```
 - Replace the `user` with the username required to login to the remote server.
 - Replace `host` with the name of the server (no www, https or other prefixes, ip address could be fine as well)
 - Replace `project` with the name of the directory that you want to install the project
+- Replace `github_username` & `repo` with the same properties of the repo where you added the deploy key to
 
-3) Add `{"deploy": "bash deploy.sh"}` to your package.json file
 
-Since all off the credentials are located in the `.env.production` file, it is safe to commit the deploy.sh file to your repo. The `.env.production` should be added to your `.gitignore` preferably.
-
-4) Run `yarn deploy` to deploy upload the project to the remote server.
+3) Test if deployment works
+`pm2 deploy ecosystem.config.js production --force`
