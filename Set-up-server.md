@@ -1,7 +1,5 @@
 # Web Environment Setup Protocol
-
-## Webserver Setup
-In this document we take a fresh installation of Ubuntu 22.04 as the basis
+For setting up the web server, we take a fresh installation of Ubuntu 22.04 as the basis
 
 ### 1) Install Packages
 
