@@ -45,5 +45,19 @@ DEPLOYMENT_REPO=git@github.com:<github_username>/<repo>.git
 3) Copy .env file to remote server
 `scp .env <user>@<host>:/var/www/strapi/<project>/source`
 
-3) Test if deployment works
+4) Test if deployment works
 `pm2 deploy ecosystem.config.js production --force`
+
+5) Update package.json
+If deployment works, add `"deploy": "pm2 deploy ecosystem.config.js production"` to the package.json file
+
+
+## Finishing steps
+Now that the deployment flow is working, we need to complete the nginx configuration. 
+1) Log in to the server via ssh, and call `create_strapi_server www.example.com`, this will prompt you for the location of your Strapi application (/var/www/strapi/<project>/source) and set-up the NGINX configuration, including SSL via certbot.
+2) Configure Strapi
+Go to https://www.example.com/admin and create a admin account, setting up a new Strapi environment will not take over any data. So make sure that you manually go through your configuration settings to validate if everything is configured as it should.
+
+
+# Deploy
+You can now deploy the application with `yarn deploy`. This requires that you commit or stash all your changes, it you don't want to do that for whatever reason. You can deploy using the following command `pm2 deploy ecosystem.config.js production`
