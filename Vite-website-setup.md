@@ -1,7 +1,7 @@
 For a Vite application, only the `dist` directory will be uploaded to the server. The [deploy script](https://github.com/JeffreyArts/server/blob/main/deploy.sh) will handle all of this. 
 
 ## Local environment 
-
+a
 1) Download the `deploy.sh` file and place it in the root of your project.
 2) Create an `.env.production` file as a copy of your .env file (`cp .env .env.production`) and add the following 4 lines:
 ```
