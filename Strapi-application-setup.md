@@ -1,5 +1,6 @@
 For a Strapi application, we use pm2 for deployment. This will create a node instance on the server. The `create_strapi_site` command will add the required configuration to nginx. In the current set-up there is no support yet for multiple Strapi running on the same server. But this can easily be achieved by modifying the [create_strapi_site](https://github.com/JeffreyArts/nginx-helper-functions/blob/main/create_strapi_site) so it will prompt for the right port number. This port number should then be equal to the `PORT` number in the `.env` file.
 
+# Setup
 
 ## Remote environment preparations
 
