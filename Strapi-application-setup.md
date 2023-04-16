@@ -42,7 +42,8 @@ DEPLOYMENT_REPO=git@github.com:<github_username>/<repo>.git
 - Replace `host` with the name of the server (no www, https or other prefixes, ip address could be fine as well)
 - Replace `project` with the name of the directory that you want to install the project
 - Replace `github_username` & `repo` with the same properties of the repo where you added the deploy key to
-
+3) Copy .env file to remote server
+`scp .env <user>@<host>:/var/www/strapi/<project>/source`
 
 3) Test if deployment works
 `pm2 deploy ecosystem.config.js production --force`
