@@ -20,5 +20,5 @@ Since all off the credentials are located in the `.env.production` file, it is s
 
 4) Run `yarn deploy` to deploy upload the project to the remote server.
 
-## Remove environment
-(wip)
+## Remote environment
+Login to the remote server `ssh <user>@<host>` and run `create_static_site <site_name>` (site_name should be the domain of the website, like: www.example.com). This command will prompt you for a domain where the project files are located, this is equal to the `DEPLOYMENT_PATH` value from the `.env.production` file. This script will create all of the required NGINX configuration, and will install a SSL certificate as well. So some more certbot related questions will be prompted as well. When you have completed all of the steps, your website will be accessible immediately.
