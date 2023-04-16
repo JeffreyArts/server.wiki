@@ -61,7 +61,7 @@ esac
 ```
 
 
-## [Deploy Static Vite Site](https://github.com/JeffreyArts/server/wiki/Strapi-application-setup)
+## [Deploy Static Vite Site](https://github.com/JeffreyArts/server/wiki/Vite-website-setup)
 
 
 ## [Deploy Strapi Application](https://github.com/JeffreyArts/server/wiki/Strapi-application-setup)
