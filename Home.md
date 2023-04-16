@@ -50,6 +50,16 @@ These scripts help to automate some steps for creating NGINX configuration files
 if [ ! -d ~/bin ]; then mkdir ~/bin; echo "export PATH=\$PATH:~/bin" >> ~/.bash_profile; fi && cd ~ && git clone https://github.com/JeffreyArts/nginx-helper-functions.git && cp nginx-helper-functions/* ~/bin/ && chmod +x ~/bin/* && source ~/.bash_profile
 ```
 
+### 5) Prepare pm2 deployment
+On default, Ubuntu doesn't allow to loading the entire .bashrc file. This is required though for succesfully running the pm2 deploy script. In order to make that script run succesfully, please comment out (or remove) the following lines in the `~/.bashrc` file so they are no longer escaping the script when pm2 tries to load it.
+```
+# If not running interactively, don't do anything
+case $- in
+    *i*) ;;
+      *) return;;
+esac
+```
+
 
 ## Deploy Static Vite Site
     - Add deploy.sh script to root of the Vue project
