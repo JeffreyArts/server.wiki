@@ -1,5 +1,4 @@
-# Web Environment Setup Protocol
-For setting up the web server, we take a fresh installation of Ubuntu 22.04 as the basis
+This document guides you through me personal preferred set-up for running my project web server, we take a fresh installation of Ubuntu 22.04 as the basis.
 
 ### 1) Install Packages
 
