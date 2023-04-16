@@ -1,7 +1,8 @@
 For a Vite application, only the `dist` directory will be uploaded to the server. The [deploy script](https://github.com/JeffreyArts/server/blob/main/deploy.sh) will handle all of this. 
 
+# Setup
+
 ## Local environment 
-a
 1) Download the `deploy.sh` file and place it in the root of your project.
 2) Create an `.env.production` file as a copy of your .env file (`cp .env .env.production`) and add the following 4 lines:
 ```
@@ -22,3 +23,6 @@ Since all off the credentials are located in the `.env.production` file, it is s
 
 ## Remote environment
 Login to the remote server `ssh <user>@<host>` and run `create_static_site <site_name>` (site_name should be the domain of the website, like: www.example.com). This command will prompt you for a domain where the project files are located, this is equal to the `DEPLOYMENT_PATH` value from the `.env.production` file. This script will create all of the required NGINX configuration, and will install a SSL certificate as well. So some more certbot related questions will be prompted as well. When you have completed all of the steps, your website will be accessible immediately.
+
+# Deploy
+To deploy with this flow, you simply run `yarn deploy`, this will build the project and deploy it to the location as described in the .env.production file. It will automatically create a back-up of the current installation before updating it with the new version, and it will also automatically clean up old versions. You can use the MAX_BACKUPS to determine how many old versions you'd like to keep.
