@@ -12,6 +12,7 @@ cd ~/.ssh
 ssh-keygen -f github_<github_username>_<repo> -t ecdsa -b 521 
 ```
 Replace `<github_username>` with the username that the repo belongs to, and replace `<repo>` with the name of the repo.
+
 3) Update (or create) `~/.ssh/config` file
 ```
 Host github.com
