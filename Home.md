@@ -61,23 +61,11 @@ esac
 ```
 
 
-## Deploy Static Vite Site
-    - Add deploy.sh script to root of the Vue project
-    - Update package.json by adding script "deploy": "bash deploy.sh" to scripts
-    - Create a .env.production file based on your .env file with the following lines:
-        ```
-        DEPLOYMENT_USER=<user>
-        DEPLOYMENT_HOST=<host>
-        DEPLOYMENT_PATH=/var/www/vite/<name>
-        MAX_BACKUPS=5
-        ```
-    - Note: Prefix 'vite' could be 'Wordpress' for a WP website
-    - Login to the web server and run `create_static_site <sub>.<domain>.<ext>`
-    - This will prompt you for the path where the project is located (same as DEPLOYMENT_PATH)
+## [Deploy Static Vite Site](https://github.com/JeffreyArts/server/wiki/Strapi-application-setup)
 
-## Deploy Strapi Application
-    - [Instructions for deploying a Strapi application]
-    - 
+
+## [Deploy Strapi Application](https://github.com/JeffreyArts/server/wiki/Strapi-application-setup)
+
 
 ## Notes 
 **NGINX Functions**
