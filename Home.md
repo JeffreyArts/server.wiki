@@ -31,21 +31,25 @@ sudo ln -s /snap/bin/certbot /usr/bin/certbot
 ### 2) Create Web Group and Add Users
 ```
 sudo groupadd web
-sudo usermod -a -G web sjeffff
+sudo usermod -a -G web ubuntu
 sudo usermod -a -G web www-data
+// Optional
+sudo adduser <username>
+sudo usermod -a -G web <username>
 ```
+
 
 ### 3) Setup Architecture
 ```
 sudo mkdir /var/www/strapi
 sudo mkdir /var/www/vite
-sudo chown sjeffff:web /var/www/vite
-sudo chown sjeffff:web /var/www/strapi
+sudo chown ubuntu:web /var/www/vite
+sudo chown ubuntu:web /var/www/strapi
 ```
 
 
 ### 4) Install [nginx-helper-scipts](https://github.com/JeffreyArts/nginx-helper-functions)
-These scripts help to automate some steps for creating NGINX configuration files. Install them for user sjeffff.
+These scripts help to automate some steps for creating NGINX configuration files. Install them for the current user.
 ```
 if [ ! -d ~/bin ]; then mkdir ~/bin; echo "export PATH=\$PATH:~/bin" >> ~/.bash_profile; fi && cd ~ && git clone https://github.com/JeffreyArts/nginx-helper-functions.git && cp nginx-helper-functions/* ~/bin/ && chmod +x ~/bin/* && source ~/.bash_profile
 ```
