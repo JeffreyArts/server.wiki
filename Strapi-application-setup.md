@@ -32,7 +32,7 @@ These are all the required steps needed for pm2 to be able to setup the deployme
 ## Local environment 
 
 1) Download the `ecosystem.config.js` file and place it in the root of your project.
-2) Run `pm2 deploy production setup`
+2) Run `export NODE_ENV=production; pm2 deploy production setup`
 ```
 DEPLOYMENT_USER=<user>
 DEPLOYMENT_HOST=<host>
@@ -47,7 +47,7 @@ DEPLOYMENT_REPO=git@github.com:<github_username>/<repo>.git
 `scp .env <user>@<host>:/var/www/strapi/<project>/source`
 
 4) Test if deployment works
-`export NODE_ENV=production; pm2 deploy ecosystem.config.js production --force`
+`pm2 deploy ecosystem.config.js production --force`
 
 5) Update package.json
 If deployment works, add `"deploy": "pm2 deploy ecosystem.config.js production"` to the package.json file
