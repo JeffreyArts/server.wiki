@@ -47,7 +47,7 @@ DEPLOYMENT_REPO=git@github.com:<github_username>/<repo>.git
 `scp .env <user>@<host>:/var/www/strapi/<project>/source`
 
 4) Test if deployment works
-`pm2 deploy ecosystem.config.js production --force`
+`export NODE_ENV=production; pm2 deploy ecosystem.config.js production --force`
 
 5) Update package.json
 If deployment works, add `"deploy": "pm2 deploy ecosystem.config.js production"` to the package.json file
