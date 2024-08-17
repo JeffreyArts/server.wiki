@@ -9,7 +9,7 @@ For a Strapi application, we use pm2 for deployment. This will create a node ins
 2) Create an ssh key
 ```
 cd ~/.ssh 
-ssh-keygen -f github_<github_username>_<repo> -t ecdsa -b 521 
+ssh-keygen -f github_JeffreyArts_jeff_payload -t ecdsa -b 521
 ```
 Replace `<github_username>` with the username that the repo belongs to, and replace `<repo>` with the name of the repo.
 
