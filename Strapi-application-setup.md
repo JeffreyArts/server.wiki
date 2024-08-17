@@ -20,7 +20,14 @@ Host github.com
     User git
     IdentityFile ~/.ssh/github_<github_username>_<repo>
 ```
-If this code already exists, you can copy the IdentityFile line, and use your newly created keyfile
+If this code already exists, you'll have to enter a new one underneath it;
+```
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/github_<github_username>_<repo>
+
+```
 
 4) Add ssh key to the list of deploy keys of your repo
 Go to your repo, and go to `settings > deploy keys > add deploy key`. For the title use <user>@<host>, and paste the contents of `~/.ssh/github_<github_username>_<repo>.pub` here. Leave `allow write access` unchecked!
