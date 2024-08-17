@@ -20,13 +20,17 @@ Host github.com
     User git
     IdentityFile ~/.ssh/github_<github_username>_<repo>
 ```
-If this code already exists, you'll have to enter a new one underneath it;
+If this code already exists, you can add a new one underneath like so; and modify the repo url in the ecosystem file.
 ```
-Host github.com
+Host <custom-host>.github.com
     HostName github.com
     User git
     IdentityFile ~/.ssh/github_<github_username>_<repo>
 
+```
+For consistency / transparent communication, id is advisable to use the host-name for a custom-host property
+```
+repo: "git@<custom-host>.github.com:<github_username>/<repo>.git",
 ```
 
 4) Add ssh key to the list of deploy keys of your repo
