@@ -15,7 +15,7 @@ MAX_BACKUPS=5
 - Replace `host` with the name of the server (no www, https or other prefixes, ip address could be fine as well)
 - Replace `project` with the name of the directory that you want to install the project
 
-3) Add `{"deploy": "bash deploy.sh"}` to your package.json file
+3) Add `{"deploy": "NODE_ENV=production bash deploy.sh"}` to your package.json file
 
 Since all off the credentials are located in the `.env.production` file, it is safe to commit the deploy.sh file to your repo. The `.env.production` should be added to your `.gitignore` preferably.
 
