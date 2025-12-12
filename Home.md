@@ -30,9 +30,16 @@ sudo ln -s /snap/bin/certbot /usr/bin/certbot
 
 ### 2) Create Web Group and Add Users
 ```
+
+
 sudo groupadd web
 sudo usermod -a -G web ubuntu
 sudo usermod -a -G web www-data
+
+// Add pm2 user to run nodejs applications on an account without root access
+sudo adduser pm2
+sudo usermod -a -G web pm2
+
 // Optional
 sudo adduser <username>
 sudo usermod -a -G web <username>
