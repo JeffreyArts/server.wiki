@@ -72,10 +72,12 @@ esac
 ```
 
 ### 6) Add 2gb memory swap
+```
 sudo fallocate -l 2G /swapfile
 sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
+```
 
 ## [Deploy Static Vite Site](https://github.com/JeffreyArts/server/wiki/Vite-website-setup)
 
