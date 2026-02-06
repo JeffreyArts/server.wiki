@@ -77,6 +77,9 @@ sudo fallocate -l 2G /swapfile
 sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
+# Make it permanent:
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+
 ```
 
 ## [Deploy Static Vite Site](https://github.com/JeffreyArts/server/wiki/Vite-website-setup)
